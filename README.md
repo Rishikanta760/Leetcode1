@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Rishikanta760/Leetcode1/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Rishikanta760/Leetcode1/tree/master/0035-search-insert-position) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishikanta760/Leetcode1/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
@@ -14,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishikanta760/Leetcode1/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Rishikanta760/Leetcode1/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
