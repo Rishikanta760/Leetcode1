@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Rishikanta760/Leetcode1/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Rishikanta760/Leetcode1/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rishikanta760/Leetcode1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
 | [2256-minimum-average-difference](https://github.com/Rishikanta760/Leetcode1/tree/master/2256-minimum-average-difference) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishikanta760/Leetcode1/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rishikanta760/Leetcode1/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -30,4 +32,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Rishikanta760/Leetcode1/tree/master/2256-minimum-average-difference) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
