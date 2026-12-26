@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Rishikanta760/Leetcode1/tree/master/2256-minimum-average-difference) |
 | [3046-split-the-array](https://github.com/Rishikanta760/Leetcode1/tree/master/3046-split-the-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishikanta760/Leetcode1/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Rishikanta760/Leetcode1/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Rishikanta760/Leetcode1/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
 | [3046-split-the-array](https://github.com/Rishikanta760/Leetcode1/tree/master/3046-split-the-array) |
+| [3842-toggle-light-bulbs](https://github.com/Rishikanta760/Leetcode1/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Rishikanta760/Leetcode1/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Rishikanta760/Leetcode1/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/Rishikanta760/Leetcode1/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -70,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Rishikanta760/Leetcode1/tree/master/2104-sum-of-subarray-ranges) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Rishikanta760/Leetcode1/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
